@@ -32,6 +32,8 @@ sealed interface Route
 @Serializable data object PlatformWebRoute : Route
 
 @Serializable data object AutomationRoute : Route
+/** 背单词: the Text A word drill, a local page (no engine, no Session). */
+@Serializable data object WordDrillRoute : Route
 /** A rule; id as a string (AutomationViewModel reads it from the SavedStateHandle). */
 @Serializable data class RuleRoute(val id: String) : Route
 

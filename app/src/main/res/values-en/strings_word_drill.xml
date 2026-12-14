@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Word drill page strings; kept in its own file so it never conflicts with strings.xml. -->
+<resources>
+    <string name="word_drill">Word drill</string>
+    <string name="wd_learn">Cards</string>
+    <string name="wd_quiz">Quiz</string>
+    <string name="wd_list">List</string>
+    <string name="wd_today">Today</string>
+    <string name="wd_due">Due</string>
+    <string name="wd_known">Known</string>
+    <string name="wd_mastery">Mastery</string>
+    <string name="wd_new_today">New today %1$d/%2$d</string>
+    <string name="wd_show">Show answer</string>
+    <string name="wd_skip">Skip</string>
+    <string name="wd_next">Next</string>
+    <string name="wd_again">Again</string>
+    <string name="wd_fuzzy">Fuzzy</string>
+    <string name="wd_good">Known</string>
+    <string name="wd_flash">Marked %1$s · next review: %2$s</string>
+    <string name="wd_right">Correct</string>
+    <string name="wd_wrong">Answer: %1$s</string>
+    <string name="wd_quiz_hint">Pick the correct meaning</string>
+    <string name="wd_colloc">Collocations</string>
+    <string name="wd_example">Example</string>
+    <string name="wd_phrase">Phrase</string>
+    <string name="wd_card_meta">%3$s · %1$d/%2$d</string>
+    <string name="wd_done_title">Round finished</string>
+    <string name="wd_done_none">Nothing due today</string>
+    <string name="wd_done_summary">%1$d cards · known %2$d · fuzzy %3$d · again %4$d</string>
+    <string name="wd_done_again">Another round</string>
+    <string name="wd_done_more">Learn 10 more</string>
+    <string name="wd_reset">Reset</string>
+    <string name="wd_reset_confirm">Tap to erase</string>
+    <string name="wd_reset_done">Progress cleared</string>
+    <string name="wd_search">Search a word or meaning</string>
+    <string name="wd_no_match">No matching word</string>
+    <string name="wd_state_new">New</string>
+    <string name="wd_state_mastered">Known</string>
+    <string name="wd_due_today">today</string>
+    <string name="wd_due_tomorrow">tomorrow</string>
+    <string name="wd_due_days">in %1$d days</string>
+    <string name="wd_due_hours">in %1$d h</string>
+    <string name="wd_due_minutes">in %1$d min</string>
+</resources>

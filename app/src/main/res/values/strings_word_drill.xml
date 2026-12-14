@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 背单词 (word drill) 页面的文案；单独成文件，避免和主 strings.xml 冲突。 -->
+<resources>
+    <string name="word_drill">背单词</string>
+    <string name="wd_learn">认词</string>
+    <string name="wd_quiz">四选一</string>
+    <string name="wd_list">词表</string>
+    <string name="wd_today">今日</string>
+    <string name="wd_due">待复习</string>
+    <string name="wd_known">已掌握</string>
+    <string name="wd_mastery">掌握</string>
+    <string name="wd_new_today">今日新词 %1$d/%2$d</string>
+    <string name="wd_show">显示答案</string>
+    <string name="wd_skip">跳过</string>
+    <string name="wd_next">下一题</string>
+    <string name="wd_again">不认识</string>
+    <string name="wd_fuzzy">模糊</string>
+    <string name="wd_good">认识</string>
+    <string name="wd_flash">记作「%1$s」· 下次复习：%2$s</string>
+    <string name="wd_right">答对了</string>
+    <string name="wd_wrong">正确答案：%1$s</string>
+    <string name="wd_quiz_hint">选出正确的中文释义</string>
+    <string name="wd_colloc">搭配</string>
+    <string name="wd_example">例句</string>
+    <string name="wd_phrase">短语</string>
+    <string name="wd_card_meta">%3$s · 第 %1$d/%2$d 张</string>
+    <string name="wd_done_title">这一轮完成了</string>
+    <string name="wd_done_none">今天没有到期的卡片</string>
+    <string name="wd_done_summary">本轮 %1$d 张 · 认识 %2$d · 模糊 %3$d · 重做 %4$d</string>
+    <string name="wd_done_again">再来一轮</string>
+    <string name="wd_done_more">再学 10 个</string>
+    <string name="wd_reset">重置</string>
+    <string name="wd_reset_confirm">再点清空</string>
+    <string name="wd_reset_done">进度已清空，今天从零开始</string>
+    <string name="wd_search">搜索单词或释义</string>
+    <string name="wd_no_match">没有匹配的词</string>
+    <string name="wd_state_new">新词</string>
+    <string name="wd_state_mastered">已掌握</string>
+    <string name="wd_due_today">今天</string>
+    <string name="wd_due_tomorrow">明天</string>
+    <string name="wd_due_days">%1$d 天后</string>
+    <string name="wd_due_hours">%1$d 小时后</string>
+    <string name="wd_due_minutes">%1$d 分钟后</string>
+</resources>

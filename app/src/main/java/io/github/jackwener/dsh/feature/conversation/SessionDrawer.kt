@@ -68,6 +68,8 @@ fun SessionDrawer(
     onNew: () -> Unit,
     onOpen: (String) -> Unit,
     onAutomation: () -> Unit,
+    /** 背单词: the Text A word drill page. */
+    onWordDrill: () -> Unit,
     /** Opens Settings, optionally at a section (SettingsSection name). */
     onSettings: (String?) -> Unit,
     onClose: () -> Unit,
@@ -104,6 +106,7 @@ fun SessionDrawer(
         }
         workspace()
         PanelEntry(R.drawable.dsw_clock_outline, stringResource(R.string.automation), onAutomation)
+        PanelEntry(R.drawable.dsw_book_open_outline, stringResource(R.string.word_drill), onWordDrill)
         PanelEntry(R.drawable.dsw_shield_outline, stringResource(R.string.drawer_permissions)) { onSettings("Phone") }
         Row(Modifier.fillMaxWidth().heightIn(min = 40.dp).padding(start = 8.dp, top = 2.dp), verticalAlignment = Alignment.CenterVertically) {
             Text(stringResource(R.string.sessions), Modifier.weight(1f), style = DshType.xs13m, color = c.labelTertiary)
